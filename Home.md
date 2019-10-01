@@ -10,8 +10,12 @@ pm4knime is developed by PADS Aachen RWTH Aachen. As a community extension for [
 
 # Documentation Sections
 * Normal User:
-This section introduces at first the project pm4knime. The category of nodes are listed in this section, too. Next, guide is given to install KNIME and the community extension pm4knime. After this, sample workflows are presented to show the use of pm4knime with KNIME. 
-Further, there is also one part document about the use of KNIME Server.
+This section provides normal user information about the project. It is divided into the following parts. 
+  * project introduction
+  * how to install pm4knime
+  * how to use pm4knime 
+  * how to use KNIME server
+
 * Developer: 
 This part aims at guiding developers understand pm4knime better and reducing effort and pain during programming. It includes the following parts.
   * how to fork and build project?
