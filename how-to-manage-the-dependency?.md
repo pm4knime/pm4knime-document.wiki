@@ -18,3 +18,33 @@ If native libraries are in need, we add their dependency by creating correspondi
 * mac 
 After this, check those folders in the build class path. 
 
+
+## Knowledge
+###### ivy, ant and maven difference
+Cited from the [website](https://ant.apache.org/ivy/m2comparison.html)
+> Apache Maven is a software project management and comprehension tool, whereas Apache Ivy is only a dependency management tool. Ant is the popular build management tool. Ivy and Ant are highly integrated.
+
+###### ivy
+`ivy.xml` is used to declare minimal dependencies. Its format is 
+```
+<ivy-module version="2.0">
+    <info organisation="prom" module="IncorporateNegativeInformation" revision="latest">
+    	<description>
+    		Version VERSION
+    	</description>
+    </info>
+    <configurations>
+   		<conf name="default" extends="lib" />
+   		<conf name="lib" />
+	</configurations>  
+    <dependencies defaultconf="default">
+    <dependency org="prom" name="ProM-Plugins" rev="latest" changing="true" transitive="true" />
+    	
+    	<dependency org="prom" name="Log" rev="latest" changing="true" transitive="true" />
+       .........
+  </dependencies>
+</ivy-module>
+```
+###### maven
+
+###### 
