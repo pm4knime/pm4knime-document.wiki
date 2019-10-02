@@ -20,6 +20,28 @@ In `<XXNodeModel>` constructor, the statement
 ```java
   super(i, j); // \(i, j \in N \), it is only used for DataTable type.
 ```
-
+If we want to use customized PortObject, we need to list all the Type there, for example
+```
+  super(new PortObjectType{XLogPortObject.TYPE} , new PortObjectType{PetriNetPortObject.TYPE, XLogPortObject.TYPE}) 
+```
+If there is no input data, like source, or output data like sink, we give it null to the PortObjectType
+```
+  super(null , new PortObjectType{PetriNetPortObject.TYPE})  // or
+  super(new PortObjectType{PetriNetPortObject.TYPE} , new PortObjectType[0])  // or
+```
+In `configure()`, correspondingly, there are different ways to create the new PortObject types.
+ * new generated types are known and consistent with constructor OutputSpec
+```
+ new DataTableSpec[] { outSpec1, outSpec2};
+```
+ * new generated types are **not known** but consistent with constructor OutputSpec
+```
+ new DataTableSpec[5]; // or 
+ new DataTableSpec[]{outSpec1, null}; // or 
+```
+ * new generated types are not consistent with constructor OutputSpec 
+```
+ throw Exception.
+```
 ### Generated Screenshot
 image is here
