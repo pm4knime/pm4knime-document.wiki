@@ -18,7 +18,7 @@ By choosing different node type, e.g. source, sink, or learner, it only changes 
 ###### Node Model
 In `<XXNodeModel>` constructor, the statement 
 ```java
-  super(i, j); // $i, j \in N $, it is only used for DataTable type.
+  super(i, j); // *i, j \in N *, it is only used for DataTable type.
 ```
 
 ### Generated Screenshot
