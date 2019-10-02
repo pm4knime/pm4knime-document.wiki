@@ -8,6 +8,8 @@ This guideline is created for developers. It provides the necessary information 
 **[how to manage the dependency?](https://github.com/pm4knime/pm4knime-document/wiki/how-to-manage-the-dependency%3F)**<br>
 **[how to release new version of this project?](https://github.com/pm4knime/pm4knime-document/wiki/how-to-release-new-version-of-this-project)**<br>
 
+### Trouble shooting
+This section is a summary of troubles happening in the development. Under those problems, possible solutions are provided.
 
 
 
