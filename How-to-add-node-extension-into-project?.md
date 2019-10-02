@@ -16,7 +16,7 @@ link is here
 By choosing different node type, e.g. source, sink, or learner, it only changes the node color shown in KNIME platform.
 
 ###### Node Model
-In `<XXNodeModel>` constructor, the statement 
+In `XXNodeModel` constructor, the statement 
 ```java
   super(i, j); // \(i, j \in N \), it is only used for DataTable type.
 ```
