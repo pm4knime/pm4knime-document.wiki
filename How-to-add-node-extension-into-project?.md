@@ -45,3 +45,22 @@ In `configure()`, correspondingly, there are different ways to create the new Po
 ```
 ### Generated Screenshot
 image is here
+
+## Knowledge 
+
+###### DataTable 
+* There is no random access for predefined DataTable in KNIME. If we want to get the data from a DataTable, we can use the iterator method. The reason behind it is storage consideration. BufferedTable allows a chunk of data in memory but not all the table in memory, especially when data is big.
+* DataTable must be created with ExecutionContext exe, and there are two ways to create a  DataTable. More information under this [link](https://www.knime.com/execute-0).
+
+######  DataCell
+* DataCell is like final variable. After declaring and initializing the value, it's impossible to change the value again, since there is no method for `setValue()`.
+* MissingCell is compatible to all DataTypes, so if we want to find the exact DataType, we need to test 
+```
+ DataCell cell = row.getCell(i);
+ if (!cell.isMissing()) {
+                // do something...
+ }
+```
+
+
+
