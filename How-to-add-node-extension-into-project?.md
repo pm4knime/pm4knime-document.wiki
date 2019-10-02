@@ -11,5 +11,15 @@ Nodes are created by Node Extension Wizard in KNIME.  To use this wizard, we nee
 link to install it ...
 ### Configuration
 link is here
+
+###### NodeType 
+By choosing different node type, e.g. source, sink, or learner, it only changes the node color shown in KNIME platform.
+
+###### Node Model
+In `<XXNodeModel>` constructor, the statement 
+```java
+  super(i, j); // $i, j \in N $, it is only used for DataTable type.
+```
+
 ### Generated Screenshot
 image is here
