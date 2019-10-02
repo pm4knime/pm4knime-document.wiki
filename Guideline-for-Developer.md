@@ -5,7 +5,9 @@ This guideline is created for developers. It provides the necessary information 
 ### Table of Contents  
 **[How to fork and build project](#build)**<br>
 **[How to add node extension into project?](#node-extension)**<br>
-**[how to manage the dependency?](#usage-instructions)**<br>
+**[how to manage the dependency?](#dependency)**<br>
+**[how to release new version of this project?](#release)**<br>
+
 
 
 
