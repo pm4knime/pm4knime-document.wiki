@@ -62,5 +62,13 @@ image is here
  }
 ```
 
+###### FlowVariable
+To enable dialog parameters set with flow variables, those dialog parameters need to implement 
+```
+saveSettingsTo() ;
+loadSettingsFrom();
+```
+
+
 
 
