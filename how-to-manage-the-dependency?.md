@@ -28,7 +28,7 @@ Cited from the [website](https://ant.apache.org/ivy/m2comparison.html)
 `ivy.xml` is used to declare minimal dependencies. Its format is 
 ```
 <ivy-module version="2.0">
-    <info organisation="prom" module="IncorporateNegativeInformation" revision="latest">
+    <info organisation="XXX" module="XXX" revision="latest">
     	<description>
     		Version VERSION
     	</description>
@@ -36,15 +36,21 @@ Cited from the [website](https://ant.apache.org/ivy/m2comparison.html)
     <configurations>
    		<conf name="default" extends="lib" />
    		<conf name="lib" />
-	</configurations>  
+    </configurations>  
     <dependencies defaultconf="default">
-    <dependency org="prom" name="ProM-Plugins" rev="latest" changing="true" transitive="true" />
-    	
+        <dependency org="prom" name="ProM-Plugins" rev="latest" changing="true" transitive="true" />
     	<dependency org="prom" name="Log" rev="latest" changing="true" transitive="true" />
-       .........
-  </dependencies>
+        .........
+    </dependencies>
 </ivy-module>
 ```
-###### maven
+
+###### maven build
+When maven works with OSGi-Bundles and Eclipse Plugins, two possible building methods. 
+* POM-first  
+Plugin maven-bundle-plugin from Apache Felix helps generate the Mainfest data for OSGi, according to pom.xml file.
+* Mainfest-first 
+The other way around. Tycho works in the rule of Mainfest-first. One advantage from this method is that we can develop plugins in the eclipse environment like before, except for one additional pom.xml in project.
+ 
 
 ###### 
