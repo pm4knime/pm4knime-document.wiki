@@ -4,3 +4,10 @@
   * [Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)
   * [Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)
   * [Usage Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Instructions)
+
+* [Guideline for Developer](https://github.com/pm4knime/pm4knime-document/wiki/Guideline-for-Normal-User)
+  * [How-to-fork-and-build-project](https://github.com/pm4knime/pm4knime-document/wiki/How-to-fork-and-build-project%3F)
+  * [How-to-add-node-extension-into-project](https://github.com/pm4knime/pm4knime-document/wiki/How-to-add-node-extension-into-project%3F)
+  * [How-to-manage-the-dependency](https://github.com/pm4knime/pm4knime-document/wiki/how-to-manage-the-dependency%3F)
+  
+
