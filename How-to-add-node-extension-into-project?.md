@@ -1,8 +1,9 @@
 # How to add node extension into project?
 
 In KNIME, the development unit is called a node. We extend pm4knime functions by creating corresponding nodes. 
-## KNIME Development Architecture
-
+## KNIME Architecture
+The following picture shows us the running mode of KNIME. 
+![KNIME Running Mode](https://github.com/pm4knime/pm4knime-document/blob/master/images/KNIMEArch.png)
 
 
 ## KNIME Extension Wizard
