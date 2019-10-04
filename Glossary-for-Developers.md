@@ -67,8 +67,8 @@ DataColumnSpec[] specs = new DataColumnSpec[vars.size()];
 
 Above codes explain that DataTableSpec can be created from columnSpec
 
- 1. BufferedDataConstainer: It is mutable, data can add to it.
- 2. ExecutionContext: 
+  * BufferedDataConstainer: It is mutable, data can add to it.
+  * ExecutionContext: 
 
 ```java
 DataTableSpec spec = createOutSpec();  
@@ -82,25 +82,25 @@ PortObject[] = new BufferedDataTable[]{cont.getTable()};
 ```
 DataTableContainer is created from ExecutionContext according to a table spec.
 
-### To convert DataTable to variables
-[TableToVariable][https://github.com/knime/knime-base/blob/master/org.knime.base/src/org/knime/base/node/flowvariable/tablerowtovariable/TableToVariableNodeModel.java]
-we need PortType
+6. FlowVariable [https://www.knime.com/wiki/flow-variables]
+ * To enable dialog parameters set with flow variables, those dialog parameters need to implement `
+`````
+`saveSettingsTo() ;`
+`loadSettingsFrom();`
+`````
+ 
+ * convert DataTable to FlowVaraible
+ [TableToVariable](https://github.com/knime/knime-base/blob/master/org.knime.base/src/org/knime/base/node/flowvariable/tablerowtovariable/TableToVariableNodeModel.java)
+
 ``` 
 new PortType[]{BufferedDataTable.TYPE}, new PortType[]{FlowVariablePortObject.TYPE}
 ``` 
- 1. PortType 
- 2. FlowVariable [https://www.knime.com/wiki/flow-variables]
-* To enable dialog parameters set with flow variables, those dialog parameters need to implement 
-```
-saveSettingsTo() ;
-loadSettingsFrom();
-```
-* They are control parameters for workflow, not like normal data..
-The process is usually done like this, 
- * get table spec by input
- * iterate on columns of this table spec to get the column spec
- * create new data cell according to the type of column spec
- * push data cell into FlowVariables
+* They are control parameters for workflow, not like normal data..`
+The process is usually done like this, `
+ * get table spec by input`
+ * iterate on columns of this table spec to get the column spec`
+ * create new data cell according to the type of column spec`
+ * push data cell into FlowVariables`
 ```java
 private DataCell[] createDefaultCells(final DataTableSpec spec) {
 final DataCell[] cells = new DataCell[spec.getNumColumns()];
@@ -125,4 +125,3 @@ if (cell != null) {
 ...
 }
 ```
-
