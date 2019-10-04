@@ -56,7 +56,7 @@ create a table, we need to keep the column of the same type as the first row.
 * DataTable must be created with ExecutionContext exe, and there are two ways to create a  DataTable. More information under this [link](https://www.knime.com/execute-0).
 
 5. DataTableSpec: 
-Considering the following codes refered from [knime-base on github][https://github.com/knime/knime-base/blob/master/org.knime.base/src/org/knime/base/node/flowvariable/variabletotablerow2/VariableToTable2NodeModel.java]
+Considering the following codes refered from [knime-base on github](https://github.com/knime/knime-base/blob/master/org.knime.base/src/org/knime/base/node/flowvariable/variabletotablerow2/VariableToTable2NodeModel.java)
 _how to convert one variable to data table?_
 ```java
 DataColumnSpec[] specs = new DataColumnSpec[vars.size()];  
