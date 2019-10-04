@@ -1,7 +1,17 @@
-KNIME Concepts Documents
+Glossary for Developers
 ===
-This folder is used to give tutorials on KNIME specialized on the integration of ProM. 
-This file describes the concepts of KNIME in order to understand it better. 
+
+This folder is used to give tutorials on project pm4knime which integrates ProM into KNIME. This file describes the concepts of KNIME in order to understand it better. 
+## Jave General Concepts
+1. Difference between jdk and jre, when to use jdk and jre
+According to this [link](https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre), we have summarized the difference here.
+> JDK&gt; JRE &gt; JVM
+> JDK = JRE + Development/debugging tools 
+> JRE = JVM + Java Packages Classes(like util, math, lang, awt,swing etc)+runtime libraries.
+> JVM = Class loader system + runtime data area + Execution Engine.
+
+In other words if you are a Java programmer you will need JDK in your system and this package will include JRE and JVM as well but if you are normal user who like to play online games then you will only need JRE and this package will not have JDK in it.
+
 
 ## KNIME General Concepts
 This section introduces the normal KNIME concepts, mainly by giving the link to online documents. 
