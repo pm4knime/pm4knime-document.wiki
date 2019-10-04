@@ -67,8 +67,8 @@ DataColumnSpec[] specs = new DataColumnSpec[vars.size()];
 
 Above codes explain that DataTableSpec can be created from columnSpec
 
-5. BufferedDataConstainer: It is mutable, data can add to it.
-6. ExecutionContext: 
+ 1. BufferedDataConstainer: It is mutable, data can add to it.
+ 2. ExecutionContext: 
 
 ```java
 DataTableSpec spec = createOutSpec();  
@@ -88,8 +88,8 @@ we need PortType
 ``` 
 new PortType[]{BufferedDataTable.TYPE}, new PortType[]{FlowVariablePortObject.TYPE}
 ``` 
-7. PortType 
-8. FlowVariable [https://www.knime.com/wiki/flow-variables]
+ 1. PortType 
+ 2. FlowVariable [https://www.knime.com/wiki/flow-variables]
 * To enable dialog parameters set with flow variables, those dialog parameters need to implement 
 ```
 saveSettingsTo() ;
