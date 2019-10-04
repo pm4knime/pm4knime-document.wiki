@@ -18,9 +18,18 @@ In this method the current values of the user settings should be added to the No
 #### NodeDialog
 A node that requires special user settings as input will need to provide a NodeDialog. 
 ###### NodeDialogPane 
-A NodeDialogPane, which will be displayed by the platform whenever a user clicks on the node to configure it. In a NodeDialogPane, you can create JPanels, add Swing components to them, layout those components, and add these composite panels as tabs to the dialog pane. Each dialog pane must implement load and save methods to transfer settings values from and into the components.
-
-KNIME provides a couple of components that can be added to a default settings pane and that allow the user to enter values. They will automatically show in the dialog below each other (or next to each other.
+A NodeDialogPane, which will be displayed by the platform whenever a user clicks on the node to configure it. In a NodeDialogPane, you can create JPanels, add Swing components to them, layout those components, and add these composite panels as tabs to the dialog pane.   Use default method to create group in a tab, the components added later before the next group belong to this group. The layout of components can be changed by setHorizontalPlacement().
+```
+createNewGroup("Your choice");
+setHorizontalPlacement(true);
+addDialogComponent(new DialogComponentStringSelection(
+      selection, "Select one:", TestNodeModel.SELECTION));
+```
+###### Default Dialog Components
+KNIME provides a couple of components that can be added to a default settings pane and that allow the user to enter values. They will automatically show in the dialog below each other (or next to each other).
+* Each dialog pane must implement load and save methods to transfer settings values from and into the components. 
+* When you instantiate the component you must provide a settings model.   
+* when you want to load the entered value in your NodeModel, you use an instance of that same SettingsModel.  
 
 ###### Relation with SettingsModel
 Besides that each dialog component needs a SettingsModel. This settings model holds the actual value of the component and does the storing, loading and validation. When you instantiate the component you must provide a settings model - when you want to load the entered value in your NodeModel, you use an instance of that same SettingsModel. To identify the value handled by the settings model, you must provide a unique configName (i.e. a string ID).
