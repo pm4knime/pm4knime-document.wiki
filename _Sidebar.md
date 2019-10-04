@@ -10,7 +10,7 @@
   * [How to add node extension into project](https://github.com/pm4knime/pm4knime-document/wiki/How-to-add-node-extension-into-project%3F)
   * [How to manage the dependency](https://github.com/pm4knime/pm4knime-document/wiki/how-to-manage-the-dependency%3F)
   * [how to release new version of this project](https://github.com/pm4knime/pm4knime-document/wiki/how-to-release-new-version-of-this-project)
-* [Glossary-for-Developers](https://github.com/pm4knime/pm4knime-document/wiki/Glossary-for-Developers)
+* [Glossary for Developers](https://github.com/pm4knime/pm4knime-document/wiki/Glossary-for-Developers)
 * [Search Guild for KNIME](https://github.com/pm4knime/pm4knime-document/wiki/Search-Guide-on-KNIME-Resource)
   
   
