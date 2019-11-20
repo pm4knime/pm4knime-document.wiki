@@ -53,16 +53,22 @@ There are input ports and output ports for one node. The types of them are:
 In this section, the regular demands on pm4knime from users are analysed and shown in pictures. Next, sample workflows in KNIME are provided to denote the usage. 
 ### 1. discover & save process model 
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-discover.PNG | width=400px| height=100px]]
+
 One example workflow with PM4KNIME is shown below:
-[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-discover-wf.PNG | width=500px| height=150px]]
+
+[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-discover-wf.PNG | width=600px| height=250px]]
 ### 2. conformance checking 
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-conformance-check.PNG | width=400px| height=200px]]
+
 One example workflow with PM4KNIME is shown below:
-[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-conformance-check-wf.PNG | width=400px| height=200px]]
+
+[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-conformance-check-wf.PNG | width=600px| height=300px]]
 ### 3. manipulate log 
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation.PNG | width=500px| height=250px]]
+
 One example workflow with PM4KNIME is shown below:
-[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation-wf.PNG | width=400px| height=300px]]
+
+[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation-wf.PNG | width=600px| height=400px]]
 ## Advance Use Cases
 ### 1. Repetitive Execution of Workflow
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-advanced-loop.PNG | width=600px| height=150px]]
