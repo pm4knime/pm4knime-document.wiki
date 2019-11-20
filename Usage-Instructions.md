@@ -64,7 +64,7 @@ One example workflow with PM4KNIME is shown below:
 
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-conformance-check-wf.PNG | width=600px| height=300px]]
 ### 3. manipulate log 
-[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation.PNG | width=500px| height=250px]]
+[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation.PNG | width=500px| height=100px]]
 
 One example workflow with PM4KNIME is shown below:
 
