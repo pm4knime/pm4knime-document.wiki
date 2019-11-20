@@ -3,18 +3,32 @@
 This is the installation for normal user of pm4knime. 
 ### Requirements: 
 * [KNIME](https://www.knime.org) version 4.0 or higher 
-The installation step can be found in https://www.knime.com/installation 
+The KNIME installation can be found in https://www.knime.com/installation. It includes three steps:
+  * [Step 1](https://www.knime.org):  asks for the registration on KNIME to support future updates and help. You can skip it and go directly to 
+  * [Step 2](https://www.knime.com/downloads/download-knime) : download the version for Windows 64x in default.
+  * [Step 3](https://www.knime.com/next-steps) : some guides on the basic usage on KNIME. After reading this instruction, you should be able to create workflow in KNIME, and read CSV file into KNIME.
+
 * community extension pm4knime
- 1. Goto Help > Install new software ... menu
- 2. Press add button
- 3. Fill text fields with url of update site which contains this node.
- 4. Select --all sites-- in `work with` pulldown
- 5. Select the node
- 6. Install software
+ The general installation for KNIME extension is described in the [link](https://www.knime.com/downloads/update). 
+Here, we briefly specify those steps for PM4KNIME extension. 
+ 1. Goto **Help** > **Install new software..**, after running KNIME.
+ 2. Press **add** button, open Dialog **Add Repository**.
+ 3. Set installation location for PM4KNIME. 
+   *  **Name** = Server-PM4KNIME. 
+   *  Set Location by clicking **Archive..** and choosing the file path 
+      jar:file:/O:/Chair/PM4KNIME/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
+   *  Click "OK" to return the previous dialog **Avaible Software**   
+ 4. Click **Work with** to select the download location created before. Sometimes, 
+it takes some time to show the extension from the location.  
+ 5. Follow the installation by clicking next.
+ 6. With **Security Warning**, click **install anyway** to continue installation.
  7. Restart KNIME
 
 ### Extension Screenshot
-Here we need one picture to show the installed pm4knime outlook. 
+After restarting KNIME, if installation succeeds, it shows one category `Process Mining` in **Node Repository**. By clicking on the name, we can get an overview of this extension PM4KNIME. 
+
+On the right part of the KNIME, some details information is given on the `Process Mining`. 
+
 
 ## KNIME Server Installation
 ### Requirments:
