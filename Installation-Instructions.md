@@ -16,7 +16,8 @@ Here, we briefly specify those steps for PM4KNIME extension.
  3. Set installation location for PM4KNIME. 
    *  **Name** = Server-PM4KNIME. 
    *  Set Location by clicking **Archive..** and choosing the file path 
-      jar:file:/O:/Chair/PM4KNIME/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
+> jar:file:/O:/Chair/PM4KNIME/PM4KNIME-Repository/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
+
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-01.PNG)
    *  Click "OK" to return the previous dialog **Available Software**   
  4. Click **Work with** to select the download location created before. Sometimes, 
