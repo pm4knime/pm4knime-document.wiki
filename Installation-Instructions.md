@@ -1,14 +1,14 @@
 # Installation Instructions
+KNIME is installed at first to enable PM4KNIME usage. After installing KNIME, the PM4KNIME as one KNIME extension is installed separately by giving a link. KNIME Server supports workflow sharing and cooperation in KNIME, its use and installation are optional in this project. 
 ## KNIME Anlaytic Platform Installation
 This is the installation for normal user of pm4knime. 
-### Requirements: 
 * [KNIME](https://www.knime.org) version 4.0 or higher 
 The KNIME installation can be found in https://www.knime.com/installation. It includes three steps:
   * [Step 1](https://www.knime.org):  asks for the registration on KNIME to support future updates and help. You can skip it and go directly to 
   * [Step 2](https://www.knime.com/downloads/download-knime) : download the version for Windows 64x in default.
   * [Step 3](https://www.knime.com/next-steps) : some guides on the basic usage on KNIME. After reading this instruction, you should be able to create workflow in KNIME, and read CSV file into KNIME.
 
-* community extension pm4knime
+## PM4KNIME installation
  The general installation for KNIME extension is described in the [link](https://www.knime.com/downloads/update). 
 Here, we briefly specify those steps for PM4KNIME extension. 
  1. Goto **Help** > **Install new software..**, after running KNIME.
