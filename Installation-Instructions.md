@@ -17,18 +17,20 @@ Here, we briefly specify those steps for PM4KNIME extension.
    *  **Name** = Server-PM4KNIME. 
    *  Set Location by clicking **Archive..** and choosing the file path 
       jar:file:/O:/Chair/PM4KNIME/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
-   *  Click "OK" to return the previous dialog **Avaible Software**   
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-01.PNG)
+   *  Click "OK" to return the previous dialog **Available Software**   
  4. Click **Work with** to select the download location created before. Sometimes, 
 it takes some time to show the extension from the location.  
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-02.PNG)
  5. Follow the installation by clicking next.
  6. With **Security Warning**, click **install anyway** to continue installation.
  7. Restart KNIME
 
 ### Extension Screenshot
 After restarting KNIME, if installation succeeds, it shows one category `Process Mining` in **Node Repository**. By clicking on the name, we can get an overview of this extension PM4KNIME. 
-
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category-overview.PNG)
 On the right part of the KNIME, some details information is given on the `Process Mining`. 
-
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category-description.PNG)
 
 ## KNIME Server Installation
 ### Requirments:
