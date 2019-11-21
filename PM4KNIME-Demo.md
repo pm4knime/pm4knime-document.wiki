@@ -1,4 +1,8 @@
-This section demonstrates the usage of PM4KNIME by giving concrete examples. The content is split into the following parts:
+This section demonstrates the usage of PM4KNIME by giving concrete examples. The data set for those examples is located in PADS Server with the link available for PADS group. 
+
+`O:\Chair\PM4KNIME\PM4KNIME-Dataset` 
+
+Based on the dataset, multiple workflows are built to show the usage in the different parts: 
 ## Basic Usage
 This part helps get familiar with PM4KNIME nodes in simple sequent workflow.
 ##### [Process Discovery ](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)
