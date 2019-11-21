@@ -6,7 +6,7 @@ One example workflow with PM4KNIME is shown below:
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-discover-wf.PNG | width=600px| height=250px]]
 
 The following steps will guide you to accomplish the task and discover a Petri net from an event log. 
-1. Download the event log in XES file from the [link](O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip). Extract it in a local folder. In this exercise, the event log running-example.xes is used.
+1. Download the event log in XES file from the PADS Server with the paath `O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip`. Extract it in a local folder. In this exercise, the event log running-example.xes is used.
 2. Create a workflow in KNIME called "PM4KNIME-Release-01-WF-Discovery".
 3. Import the event log running-example.xes
     * Drag the node **Event Log Reader** from the category **ProcessMining->IO** or by searching the related name, like "Event" in Node Repository. 
