@@ -9,11 +9,14 @@ The KNIME installation can be found in https://www.knime.com/installation. It in
   * [Step 3](https://www.knime.com/next-steps) : some guides on the basic usage on KNIME. After reading this instruction, you should be able to create workflow in KNIME, and read CSV file into KNIME.
 
 ## PM4KNIME installation
- The general installation for KNIME extension is described in the [link](https://www.knime.com/downloads/update). 
+The general installation for KNIME extension is described in the [link](https://www.knime.com/downloads/update). 
 Here, we briefly specify those steps for PM4KNIME extension. 
  1. Goto **Help** > **Install new software..**, after running KNIME.
  2. Press **add** button, open Dialog **Add Repository**.
- 3. Set installation location for PM4KNIME. 
+ 3. Set installation location for PM4KNIME.  
+    As explaliend in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. Now, the **local repository**  is available on PADS Server with the path. 
+`O:\Chair\PM4KNIME\PM4KNIME-Repository\pm4knime.p2-0.0.2-SNAPSHOT.zip`
+   To access the PM4KNIME extension, the following options are set: 
    *  **Name** = Server-PM4KNIME. 
    *  Set Location by clicking **Archive..** and choosing the file path 
 > jar:file:/O:/Chair/PM4KNIME/PM4KNIME-Repository/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
