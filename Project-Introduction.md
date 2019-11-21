@@ -16,12 +16,13 @@ Algorithm Name | Input Type | Output Type | Reference
  ILP Miner        | event log  | Petri net |
 
 * conformance checking 
-Conformance checking analyzes the deviations between a reference process model and observed behaviors driven from its execution. It evaluates the model in the listed perspectives.
+Conformance checking analyzes the deviations between a reference process model and observed behaviors driven from its execution. Firstly, alignment-based replay is carried with inputs of an event log and Petri net. The replayed result is given in alignment. Based on the alignment, it evaluates the model in the listed perspectives.
+
 Measurement | Input Type | Output Type | Reference
 ------------ | ------------- |------------ | ------------
- Fitness    | event log + Petri net | fitness value + projected model + alignment  |
- Performance  | event log   + Petri net | projected model | 
- Precision |event log   + Petri net | precision value | 
+ Fitness    | replayer result in alignment | fitness value + projected model  |
+ Performance  |replayer result in  alignment | performance statistical info + projected model | 
+ Precision |replayer result in alignment| precision statistical info | 
 
 * log manipulation 
 The input and output are of the same type in event log. Filtering log, sampling log, merge log and adding noises into log are common manipulation on log. 
