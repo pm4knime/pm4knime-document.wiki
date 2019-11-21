@@ -3,7 +3,7 @@
 * [Guideline for Normal User](https://github.com/pm4knime/pm4knime-document/wiki/Guideline-for-Normal-User)
   * [Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)
   * [Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)
-  * [Usage Instruction]
+  * Usage Instruction
     * [KNIME Important Concepts](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Important-Concepts)
     * [PM4KNIME Demo](https://github.com/pm4knime/pm4knime-document/wiki/PM4KNIME-Demo)
       * [Demo Process Discovery](https://github.com/pm4knime/pm4knime-document/wiki/Demo-----Process-Discovery)
