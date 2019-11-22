@@ -22,7 +22,6 @@ Steps to create the workflow above are
  * Import the Parameter settings file with node **Excel Reader(XLS)**.  The configuration looks in the following way.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/XLSReader-configuration-01.PNG)
 
-
 The noise-threshold can be seen through Preview Tab at the bottom, which helps read the parameter settings right.
 3. Begin Loop with predefined `Loop Structure` in KNIME. `Loop Structure` requires the explicit **XX Loop Start** and **XX Loop End** nodes. The workflow between **XX Loop Start** and **XX Loop End** is the loop body and executed with the specified iterations. There are multiple nodes in KNIME. More information can be found with this [link](https://www.knime.com/nodeguide/control-structures/loops). 
  * In the current case, use the node **Table Row to Variable Loop Start**, which reads from the Data Table and generates the Flow Variable according to the column specification. In every loop, it reads the next row assigns the values to Flow Variables. 
@@ -39,9 +38,10 @@ The noise-threshold can be seen through Preview Tab at the bottom, which helps r
    * Configure the node with following settings.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/FileName-configuration-01.PNG)
    It generates the one `Flow Variable` called `filePath`.
+![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/FileName-result-01.PNG)
    * Connect the output port `Flow Variable` in Node **Create File Name** to assign `filePath` to the Petri net file path 
-4. End Loop  with node **Variable Loop End**. This node requires the input type is `Flow Variable`. To output the filePath and noise threshold, we connect the output port of **Create File Name** with the input port of **Variable Loop End**.
+4. End Loop with node **Variable Loop End**. This node requires the input type is `Flow Variable`. To output the filePath and noise threshold, we connect the output port of **Create File Name** with the input port of **Variable Loop End**.
  * Configure the **Variable Loop End** to specify its output data. Flow Variable `filePath`, `noise-threshold` and `RowID` are chosen. 
-![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/FileName-configuration-01.PNG)
+![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/LoopEnd-Variable-configuration-01.PNG)
 5. Execute the loop simply by clicking the last node **Variable Loop End**. Or click the Running button at the top menu. After execution, all the outputs from each loop is summarized at the output port of  **Variable Loop End**. The following figure shows one overview.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/LoopEnd-Variable-result-01.PNG)
