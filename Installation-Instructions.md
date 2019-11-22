@@ -24,6 +24,7 @@ Here, we briefly specify those steps for PM4KNIME extension.
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-01.PNG)
    *  Click "OK" to return the previous dialog **Available Software**   
   #### Attention! If you can't access the PADS Server, there is one way working around. However, it still follows the local installation strategy shown before. 
+
     * Download the .zip file from the link https://github.com/pm4knime/pm4knime-libs/raw/master/pm4knime-jars/pm4knime.p2-0.0.2-SNAPSHOT.zip
     * Save it locally
     * Set the **Archive** as the path to the .zip file.
