@@ -12,5 +12,5 @@ There are hidden flow variables in Node _**XX_Loop_Start/End**_. They are local 
 We can connect the other nodes to use the flow variables. Even output them into the data table. 
 
 One sample from KNIME is given
-[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-advanced-loop-wf.PNG | width=800px| height=600px]]
+[[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-advanced-loop-wf.PNG | width=800px| height=400px]]
 
