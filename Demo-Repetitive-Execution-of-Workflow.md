@@ -14,3 +14,5 @@ We can connect the other nodes to use the flow variables. Even output them into 
 One sample from KNIME is given
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-advanced-loop-wf.PNG | width=800px| height=400px]]
 
+Steps to create the workflow above are 
+1. Download the event log from 
