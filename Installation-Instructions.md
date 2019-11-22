@@ -1,20 +1,20 @@
 # Installation Instructions
 KNIME is installed at first to enable PM4KNIME usage. After installing KNIME, the PM4KNIME as one KNIME extension is installed separately by giving a link. KNIME Server supports workflow sharing and cooperation in KNIME, its use and installation are optional in this project. 
 ## KNIME Anlaytic Platform Installation
-This is the installation for normal user of pm4knime. 
+This is the installation for the normal user of pm4knime. 
 * [KNIME](https://www.knime.org) version 4.0 or higher 
 The KNIME installation can be found in https://www.knime.com/installation. It includes three steps:
   * [Step 1](https://www.knime.org):  asks for the registration on KNIME to support future updates and help. You can skip it and go directly to 
   * [Step 2](https://www.knime.com/downloads/download-knime) : download the version for Windows 64x in default.
-  * [Step 3](https://www.knime.com/next-steps) : some guides on the basic usage on KNIME. After reading this instruction, you should be able to create workflow in KNIME, and read CSV file into KNIME.
+  * [Step 3](https://www.knime.com/next-steps): some guides on the basic usage on KNIME. After reading this instruction, you should be able to create a workflow in KNIME, and read CSV file into KNIME.
 
 ## PM4KNIME installation
 The general installation for KNIME extension is described in the [link](https://www.knime.com/downloads/update). 
 Here, we briefly specify those steps for PM4KNIME extension. 
  1. Goto **Help** > **Install new software..**, after running KNIME.
  2. Press **add** button, open Dialog **Add Repository**.
- 3. Set installation location for PM4KNIME.  
-    As explaliend in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. Now, the **local repository**  is available on PADS Server with the path. 
+ 3. Set the installation location for PM4KNIME.  
+    As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. Now, the **local repository**  is available on PADS Server with the path. 
 `O:\Chair\PM4KNIME\PM4KNIME-Repository\pm4knime.p2-0.0.2-SNAPSHOT.zip`
    To access the PM4KNIME extension, the following options are set: 
    *  **Name** = Server-PM4KNIME. 
@@ -27,7 +27,7 @@ Here, we briefly specify those steps for PM4KNIME extension.
 it takes some time to show the extension from the location.  
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-02.PNG)
  5. Follow the installation by clicking next.
- 6. With **Security Warning**, click **install anyway** to continue installation.
+ 6. With **Security Warning**, click **install anyway** to continue the installation.
  7. Restart KNIME
 
 ### Extension Screenshot
@@ -49,5 +49,5 @@ On the right part of the KNIME, some details information is given on the `Proces
  * only 5 active users are allowed to log in KNIME Server. 
  * more than 5 users are allowed to register in KNIME Server
  * the active state of one user is marked since he/she logs in KNIME Server. It will turn into idle after one week.
-*  there is also the possibility to apply for license without 5 user limit. But at first, notated by people here, Let us start with 5. 
-* the license is valid for one year. Before the expire, We need to contact KNIME team again to update the license. 
+*  there is also the possibility to apply for a license without 5 user limit. But at first, notated by people here, Let us start with 5. 
+* the license is valid for one year. Before they expire, We need to contact KNIME team again to update the license. 
