@@ -19,7 +19,8 @@ To create this workflow, those steps are in need:
 2. Import CSV into KNIME with node **CSV Reader**.
 3. Use node **Python Script** to add a category to the Data table. 
  * Configure the node **Python Script** with settings
-`# Copy input to output
+```python
+# Copy input to output
 costValues = input_table['Costs']
 print(costValues.mean())
 
@@ -39,7 +40,7 @@ for idx in range(0, len(costValues)) :
 print(len(ctg))
 input_table['category'] = ctg
 
-output_table = input_table.copy()`
+output_table = input_table.copy()```
 
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PythonScript-configuration-01.PNG)
 
@@ -54,7 +55,8 @@ To simplify the workflow, the input and output are enclosed in Python Script. In
 
 1. Drag node **Python Source** into KNIME 
 2. Configure it like the following
->from pandas import DataFrame
+```python
+from pandas import DataFrame
 from pm4py.algo.discovery.alpha import factory as alpha_miner
 from pm4py.objects.log.importer.xes import factory as xes_importer
 from pm4py.visualization.petrinet import factory as vis_factory
@@ -65,7 +67,7 @@ log = xes_importer.import_log('E:\\Datasets\\PM4KNIME\\Dataset\\Chapter_1\\runni
 net, initial_marking, final_marking = alpha_miner.apply(log)
 gviz = vis_factory.apply(net, initial_marking, final_marking)
 vis_factory.view(gviz)
- 
+```
 
  ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PythonSouce-configuration-01.PNG)
  
