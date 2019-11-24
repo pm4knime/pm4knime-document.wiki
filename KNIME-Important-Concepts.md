@@ -10,6 +10,7 @@ There are four types states of nodes in KNIME.
 last configuration. 
 * Executed in Green light:  State after execution is successful. 
 * Error in Red Cross:   Some errors show during execution. 
+
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/KNIME-states.PNG)
 
 Cancel the execution of node by **Reset**, the node changes from _**Executed**_ into _**configured**_.
@@ -24,6 +25,7 @@ There are input ports and output ports for one node. The types of them are:
 6. Database Query in Maroon Rectangle:
 
 ## FlowVariable 
+Flow Variable is shown as one red circle in KNIME and usually used to configure parameters automatically. 
 #### Usage 
 [https://www.knime.com/knime-introductory-course/chapter7/section1/creation-and-usage-of-flow-variables] 
 ##### Goal: Try to parameterize the automation of workflow. 
@@ -34,6 +36,8 @@ There are input ports and output ports for one node. The types of them are:
 
 ## Loop Structure
 The detailed information can be found in [KNIME Loop](https://www.knime.com/nodeguide/control-structures/loops). 
+![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/KNIME-loop.PNG)
+
 Most important things to remember are: 
 * In KNIME, it requires two nodes in pair to explicitly represent the loop start and loop end. The format for the pair is 
 `XXX Loop Start` and `XXX Loop End`. 
