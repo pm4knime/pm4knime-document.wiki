@@ -19,6 +19,7 @@ To create this workflow, those steps are in need:
 2. Import CSV into KNIME with node **CSV Reader**.
 3. Use node **Python Script** to add a category to the Data table. 
  * Configure the node **Python Script** with settings
+
 ```python
 # Copy input to output
 costValues = input_table['Costs']
@@ -40,7 +41,8 @@ for idx in range(0, len(costValues)) :
 print(len(ctg))
 input_table['category'] = ctg
 
-output_table = input_table.copy()```
+output_table = input_table.copy()
+```
 
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PythonScript-configuration-01.PNG)
 
@@ -55,6 +57,7 @@ To simplify the workflow, the input and output are enclosed in Python Script. In
 
 1. Drag node **Python Source** into KNIME 
 2. Configure it like the following
+
 ```python
 from pandas import DataFrame
 from pm4py.algo.discovery.alpha import factory as alpha_miner
