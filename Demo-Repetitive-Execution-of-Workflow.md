@@ -28,15 +28,15 @@ The noise-threshold can be seen through Preview Tab at the bottom, which helps r
   * In the current case, use the node **Table Row to Variable Loop Start**, which reads from the Data Table and generates the Flow Variable according to the column specification. In every loop, it reads the next row assigns the values to Flow Variables. 
   * Drag **Inductive Miner** into KNIME for the process discovery. As known, the discovery is repeated with different noise threshold settings. Therefore, it should be put into the right side of the loop node **Table Row to Variable Loop Start**. 
   * Configure the node **Inductive Miner**. 
-   * Set the Inductive Miner strategy to be `Inductive Miner -- Infrequent`
-   * Set the noise threshold by going the Tab FlowVariable and clicking the DropDown Box at NoiseThreshold. Choose the flow variable "noise-threshold". 
+    * Set the Inductive Miner strategy to be `Inductive Miner -- Infrequent`
+    * Set the noise threshold by going the Tab FlowVariable and clicking the DropDown Box at NoiseThreshold. Choose the flow variable "noise-threshold". 
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/InductiveMiner-configuration-fv-01.PNG)
  After this, the configuration panel looks like this
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/InductiveMiner-configuration-fv-02.PNG)
   *  Export the Petri net with the node **Petrinet Writer**. To avoid the overwriting error happening with the same name for exporting Petri net. Different names should be given according to the noise threshold.
-   * Drag **Create File Name** into KNIME to generate the file name for exporting the Petri net.  
-   * Connect with the output port `Flow Variable` in Node **Table Row to Variable Loop Start** to get the `noise threshold` value. 
-   * Configure the node with following settings.
+  *  Drag **Create File Name** into KNIME to generate the file name for exporting the Petri net.  
+    * Connect with the output port `Flow Variable` in Node **Table Row to Variable Loop Start** to get the `noise threshold` value. 
+    * Configure the node with the following settings.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/FileName-configuration-01.PNG)
    It generates the one `Flow Variable` called `filePath`.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/FileName-result-01.PNG)
