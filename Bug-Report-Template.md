@@ -1,4 +1,4 @@
-This section provides the Email template to report bugs on PM4KNIME, aiming to benefit the easy communication and clear problem report. 
+This section provides the Email template to report bugs on PM4KNIME, aiming to benefit the easy communication and clear problem report. Before you report bugs, please make sure your current version the newest.
 
 ## PM4KNIME bug report in Email 
 Email address: kefang.ding@pads.rwth-aachen.de
