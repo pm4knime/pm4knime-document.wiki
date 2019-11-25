@@ -16,7 +16,7 @@ One sample from KNIME is given
 
 The goal of this workflow is to discover different process models in Petri net with different noise thresholds under the strategy `Inductive Miner -- Infrequent`.
 Steps to create the workflow above are 
-1. Download the event log `running-example.xes` from the PADS Server with the path `O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip` and the parameter settings excel file 'demo-loop-discovery-noise-threshold.xlsx' from `O:\Chair\PM4KNIME\PM4KNIME-Dataset\ParameterSetting`. 'demo-loop-discovery-noise-threshold.xlsx' saves the different noise threshold for Inductive Miner. 
+1. Download the event log `repairExample.xes`  and the parameter settings excel file 'demo-loop-discovery-noise-threshold.xlsx' from the [dataset](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_8.zip). 'demo-loop-discovery-noise-threshold.xlsx' saves the different noise threshold for Inductive Miner. 
 2. Import the event log file and the parameter settings file.
  * Import the event log with node **Event Log Reader**.
  * Import the Parameter settings file with node **Excel Reader(XLS)**.  The configuration looks in the following way.
