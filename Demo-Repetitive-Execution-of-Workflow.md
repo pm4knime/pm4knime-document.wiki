@@ -23,6 +23,7 @@ Steps to create the workflow above are
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/XLSReader-configuration-01.PNG)
 
 The noise-threshold can be seen through Preview Tab at the bottom, which helps read the parameter settings right.
+
 3. Begin Loop with predefined `Loop Structure` in KNIME. `Loop Structure` requires the explicit **XX Loop Start** and **XX Loop End** nodes. The workflow between **XX Loop Start** and **XX Loop End** is the loop body and executed with the specified iterations. There are multiple nodes in KNIME. More information can be found with this [link](https://www.knime.com/nodeguide/control-structures/loops). 
  * In the current case, use the node **Table Row to Variable Loop Start**, which reads from the Data Table and generates the Flow Variable according to the column specification. In every loop, it reads the next row assigns the values to Flow Variables. 
  * Drag **Inductive Miner** into KNIME for the process discovery. As known, the discovery is repeated with different noise threshold settings. Therefore, it should be put into the right side of the loop node **Table Row to Variable Loop Start**. 
