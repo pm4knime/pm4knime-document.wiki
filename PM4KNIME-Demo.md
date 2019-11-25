@@ -1,6 +1,4 @@
-This section demonstrates the usage of PM4KNIME by giving concrete examples. The data set for those examples is located in PADS Server with the link available for PADS group. 
-
-`O:\Chair\PM4KNIME\PM4KNIME-Dataset` 
+This section demonstrates the usage of PM4KNIME by giving concrete examples. The data set for those examples is located in github under the [link](https://github.com/pm4knime/pm4knime-document/tree/master/dataset).
 
 Based on the dataset, multiple workflows are built to show the usage in the different parts: 
 ## Basic Usage
