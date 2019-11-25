@@ -7,7 +7,7 @@ One example workflow with PM4KNIME is shown below:
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-conformance-check-wf.PNG | width=600px| height=300px]]
 
 To create the workflow shown above, the following steps are required. 
-1. Download the CSV file from the PADS Server with the path O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip. Extract it in a local folder. In this exercise, the event log running-example.csv is used.
+1. Download the [dataset](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_1.zip). Extract the CSV file `running-example.csv` from the downloaded dataset. 
 2. Import the CSV file into KNIME with node **CSV Reader**.  The detail on this node can be found in the [link](https://nodepit.com/node/org.knime.base.node.io.csvreader.CSVReaderNodeFactory). 
   * Configure the settings like this dialog
  ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/CSVReader-configuration-01.PNG)
