@@ -35,6 +35,21 @@ it takes some time to show the extension from the location.
  6. With **Security Warning**, click **install anyway** to continue the installation.
  7. Restart KNIME
 
+### PM4KNIME Updates and Uninstall
+After installation of PM4KNIME, if there is a new version available, it is recommended to update the installed version. The update can be done into ways:
+ * With all updates into KNIME
+  1. **File** > **Update KNIME**. It lists all the extensions for updates. Sometimes, it takes a long time to show.
+  2. Choose PM4KNIME to update.
+ * Specific update for PM4KNIME and Uninstallation
+  1. **File** >  **Install KNIME Extension** 
+  2. Choose the **what is already installed ** and click on it. It shows the installed extensions in KNIME.
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-update-01.PNG)
+
+  3. Choose pm4knime Feature. At the bottom, three options are shown, **Update**, **Uninstall** and **Properties**.
+  4. Click on **Update** and follow the instructions later to update PM4KNIME.  or
+  5. Click on **Uninstall** and follow the instructions later to uninstall PM4KNIME. 
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-update-02.PNG)
+
 ### Extension Screenshot
 After restarting KNIME, if installation succeeds, it shows one category `Process Mining` in **Node Repository**. By clicking on the name, we can get an overview of this extension PM4KNIME. 
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category-overview.PNG)
