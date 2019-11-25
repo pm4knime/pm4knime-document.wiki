@@ -16,10 +16,10 @@ Here, we briefly specify those steps for PM4KNIME extension.
  3. Set the installation location for PM4KNIME.  
     As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. We will introduce the **url** download at first. 
  * **URL** installation
-  1. Set Name = Online PM4KNIME
-  2. Set Location = `http://80.211.142.26/pm4knime-repository/`
+   1. Set Name = Online PM4KNIME
+   2. Set Location = `http://80.211.142.26/pm4knime-repository/`
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images//PM4KNIME-installation-01.PNG)
-  3. Click "OK" to return the previous dialog **Available Software**   
+   3. Click "OK" to return the previous dialog **Available Software**   
  
  * **Local Installation** 
    1. Download the .zip file from the link https://github.com/pm4knime/pm4knime-libs/raw/master/pm4knime-jars/pm4knime.p2-0.0.2-SNAPSHOT.zip
