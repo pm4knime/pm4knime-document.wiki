@@ -2,7 +2,8 @@ In this part, the workflow which combines the KNIME and PM4KNIME nodes is listed
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/demo-simple-integrate-in-knime.PNG)
 
 Assuming the goal is to discover the relation of activity and its cost relation with the help of the decision tree. One concrete example is given in the following figure. 
-![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/demo-simple-integrate-in-knime-wf-02.PNG)
+
+![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/demo-simple-integrate-in-knime-wf-01.PNG)
 
 The steps to build the workflow are listed below. 
 1. Download the dataset from the [github link](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_1.zip). Extrace the event log `running-example.xes`.
