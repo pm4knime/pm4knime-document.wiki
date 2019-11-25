@@ -5,7 +5,7 @@ Assuming the goal is to discover the relation of activity and its cost relation 
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/demo-simple-integrate-in-knime-wf-02.PNG)
 
 The steps to build the workflow are listed below. 
-1. Download the event log running-example.xes from the PADS Server with the path `O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip`.
+1. Download the dataset from the [github link](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_1.zip). Extrace the event log `running-example.xes`.
 2. Import the event log into KNIME
 3. Convert the event log into Data Table with all attributes. 
 4. Filter the Data Table with node **Column Filter** and keep the attributes `Event Attribute#Costs` and `Event Attribute#concept:name` with the configuration. 
