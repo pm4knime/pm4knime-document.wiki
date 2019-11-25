@@ -11,7 +11,7 @@
      * [Demo Repetitive Execution of Workflow](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Repetitive-Execution-of-Workflow)
      * [Demo Parameter Optimization](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Parameter-Optimization)
      * [Demo Organization on-Workflow](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Organization-on-Workflow)
-     * [Demo Work with KNIME Nodes](https://github.com/pm4knime/pm4knime-document/wiki/DemoWork-with-KNIME-Nodes)
+     * [Demo Work with KNIME Nodes](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Work-with-KNIME-Nodes)
      * [Demo Work with Java Programming](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Work-with-Java-Programming)
      * [Demo Work with Python Programming](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Work-with-Python-Programming)
   * [Bug Report on PM4KNIME](https://github.com/pm4knime/pm4knime-document/wiki/Bug-Report-Template)  
