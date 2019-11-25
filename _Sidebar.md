@@ -5,7 +5,7 @@
   * [Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)
   * [KNIME Important Concepts](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Important-Concepts)
   * [PM4KNIME Demo](https://github.com/pm4knime/pm4knime-document/wiki/PM4KNIME-Demo)
-     * [Demo Process Discovery](https://github.com/pm4knime/pm4knime-document/wiki/Demo-----Process-Discovery)
+     * [Demo Process Discovery](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Process-Discovery)
      * [Demo Conformance Checking](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Conformance-Checking)
      * [Demo Log Manipulation](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Log-Manipulation)
      * [Demo Repetitive Execution of Workflow](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Repetitive-Execution-of-Workflow)
