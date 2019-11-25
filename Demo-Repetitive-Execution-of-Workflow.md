@@ -18,22 +18,22 @@ The goal of this workflow is to discover different process models in Petri net w
 Steps to create the workflow above are 
 1. Download the event log `repairExample.xes`  and the parameter settings excel file 'demo-loop-discovery-noise-threshold.xlsx' from the [dataset](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_8.zip). 'demo-loop-discovery-noise-threshold.xlsx' saves the different noise threshold for Inductive Miner. 
 2. Import the event log file and the parameter settings file.
- * Import the event log with node **Event Log Reader**.
- * Import the Parameter settings file with node **Excel Reader(XLS)**.  The configuration looks in the following way.
+  * Import the event log with node **Event Log Reader**.
+  * Import the Parameter settings file with node **Excel Reader(XLS)**.  The configuration looks in the following way.
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/XLSReader-configuration-01.PNG)
 
 The noise-threshold can be seen through Preview Tab at the bottom, which helps read the parameter settings right.
 
 3. Begin Loop with predefined `Loop Structure` in KNIME. `Loop Structure` requires the explicit **XX Loop Start** and **XX Loop End** nodes. The workflow between **XX Loop Start** and **XX Loop End** is the loop body and executed with the specified iterations. There are multiple nodes in KNIME. More information can be found with this [link](https://www.knime.com/nodeguide/control-structures/loops). 
- * In the current case, use the node **Table Row to Variable Loop Start**, which reads from the Data Table and generates the Flow Variable according to the column specification. In every loop, it reads the next row assigns the values to Flow Variables. 
- * Drag **Inductive Miner** into KNIME for the process discovery. As known, the discovery is repeated with different noise threshold settings. Therefore, it should be put into the right side of the loop node **Table Row to Variable Loop Start**. 
- * Configure the node **Inductive Miner**. 
-  * Set the Inductive Miner strategy to be `Inductive Miner -- Infrequent`
-  * Set the noise threshold by going the Tab FlowVariable and clicking the DropDown Box at NoiseThreshold. Choose the flow variable "noise-threshold". 
+  * In the current case, use the node **Table Row to Variable Loop Start**, which reads from the Data Table and generates the Flow Variable according to the column specification. In every loop, it reads the next row assigns the values to Flow Variables. 
+  * Drag **Inductive Miner** into KNIME for the process discovery. As known, the discovery is repeated with different noise threshold settings. Therefore, it should be put into the right side of the loop node **Table Row to Variable Loop Start**. 
+  * Configure the node **Inductive Miner**. 
+   * Set the Inductive Miner strategy to be `Inductive Miner -- Infrequent`
+   * Set the noise threshold by going the Tab FlowVariable and clicking the DropDown Box at NoiseThreshold. Choose the flow variable "noise-threshold". 
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/InductiveMiner-configuration-fv-01.PNG)
  After this, the configuration panel looks like this
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/InductiveMiner-configuration-fv-02.PNG)
- *  Export the Petri net with the node **Petrinet Writer**. To avoid the overwriting error happening with the same name for exporting Petri net. Different names should be given according to the noise threshold.
+  *  Export the Petri net with the node **Petrinet Writer**. To avoid the overwriting error happening with the same name for exporting Petri net. Different names should be given according to the noise threshold.
    * Drag **Create File Name** into KNIME to generate the file name for exporting the Petri net.  
    * Connect with the output port `Flow Variable` in Node **Table Row to Variable Loop Start** to get the `noise threshold` value. 
    * Configure the node with following settings.
