@@ -14,7 +14,7 @@
      * [Demo Work with KNIME Nodes](https://github.com/pm4knime/pm4knime-document/wiki/DemoWork-with-KNIME-Nodes)
      * [Demo Work with Java Programming](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Work-with-Java-Programming)
      * [Demo Work with Python Programming](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Work-with-Python-Programming)
-    
+  * [Bug Report on PM4KNIME](https://github.com/pm4knime/pm4knime-document/wiki/Bug-Report-Template)  
   * [KNIME Server Usage](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Server-Usage)
 * [Guideline for Developer](https://github.com/pm4knime/pm4knime-document/wiki/Guideline-for-Developer)
   * [How to fork and build project](https://github.com/pm4knime/pm4knime-document/wiki/How-to-fork-and-build-project%3F)
