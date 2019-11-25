@@ -5,7 +5,7 @@ This section demonstrates the usage of PM4KNIME by giving concrete examples. The
 Based on the dataset, multiple workflows are built to show the usage in the different parts: 
 ## Basic Usage
 This part helps get familiar with PM4KNIME nodes in simple sequent workflow.
-##### [Process Discovery ](https://github.com/pm4knime/pm4knime-document/wiki/Demo-----Process-Discovery)
+##### [Process Discovery ](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Process-Discovery)
 ##### [Conformance Checking ](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Conformance-Checking)
 ##### [Log Manipulation](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Log-Manipulation)
 
