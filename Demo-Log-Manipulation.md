@@ -6,7 +6,7 @@ One example workflow with PM4KNIME is shown below:
 [[https://github.com/pm4knime/pm4knime-document/blob/master/images/demo-simple-log-manipulation-wf.PNG | width=600px| height=400px]]
 
 The steps to create the workflow above are 
-1. Download dataset `chapter_1` from the PADS PADS Server with the path `O:\Chair\PM4KNIME\PM4KNIME-Dataset\chapter_1.zip`. Extract it into local folder.  
+1. Download the [dataset](https://github.com/pm4knime/pm4knime-document/blob/master/dataset/chapter_1.zip) from github. Extract the event log file `running-example.xes` from the downloaded dataset. 
 2. Import `running-example-non-conforming.xes` and `running-example-just-two-cases.xes` into KNIME with two nodes **Event Log Reader**. 
 3. Filter the event log `running-example-non-conforming.xes` with node **Filter Event Log**. Here, to filter the traces with Resource "Pete", meanwhile, the traces without the Resource "Pete" are ignored, the configuration is set in the next figure.  
 ![image](https://github.com/pm4knime/pm4knime-document/raw/master/images/LogFilter-configuration-01.PNG "Filter Configuration")
