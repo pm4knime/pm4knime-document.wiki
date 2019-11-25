@@ -14,20 +14,20 @@ Here, we briefly specify those steps for PM4KNIME extension.
  1. Goto **Help** > **Install new software..**, after running KNIME.
  2. Press **add** button, open Dialog **Add Repository**.
  3. Set the installation location for PM4KNIME.  
-    As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. Now, the **local repository**  is available on PADS Server with the path. 
-`O:\Chair\PM4KNIME\PM4KNIME-Repository\pm4knime.p2-0.0.2-SNAPSHOT.zip`
-   To access the PM4KNIME extension, the following options are set: 
-   *  **Name** = Server-PM4KNIME. 
-   *  Set Location by clicking **Archive..** and choosing the file path 
-> jar:file:/O:/Chair/PM4KNIME/PM4KNIME-Repository/pm4knime.p2-0.0.2-SNAPSHOT.zip!/
-
+    As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. We will introduce the **url** download at first. 
+ * **URL** installation
+  1. Set Name = Online PM4KNIME
+  2. Set Location = `http://80.211.142.26/pm4knime-repository/`
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images//PM4KNIME-installation-01.PNG)
+  3. Click "OK" to return the previous dialog **Available Software**   
+ 
+ * **Local Installation** 
+   1. Download the .zip file from the link https://github.com/pm4knime/pm4knime-libs/raw/master/pm4knime-jars/pm4knime.p2-0.0.2-SNAPSHOT.zip
+   2. Save it locally
+   3. Set the **Archive** as the path to the .zip file.
+   4. Click "OK" to return the previous dialog **Available Software**   
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-01.PNG)
-   *  Click "OK" to return the previous dialog **Available Software**   
-  #### Attention! If you can't access the PADS Server, there is one way working around. However, it still follows the local installation strategy shown before. 
 
-    (1). Download the .zip file from the link https://github.com/pm4knime/pm4knime-libs/raw/master/pm4knime-jars/pm4knime.p2-0.0.2-SNAPSHOT.zip
-    (2). Save it locally
-    (3). Set the **Archive** as the path to the .zip file.
  4. Click **Work with** to select the download location created before. Sometimes, 
 it takes some time to show the extension from the location.  
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-02.PNG)
