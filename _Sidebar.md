@@ -4,7 +4,7 @@
   * [Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)
   * [Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)
   * [KNIME Important Concepts](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Important-Concepts)
-  * [PM4KNIME Demo](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Intruction-with-Demos)
+  * [Usage Intruction with Demos](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Intruction-with-Demos)
      * [Demo Process Discovery](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Process-Discovery)
      * [Demo Conformance Checking](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Conformance-Checking)
      * [Demo Log Manipulation](https://github.com/pm4knime/pm4knime-document/wiki/Demo-Log-Manipulation)
