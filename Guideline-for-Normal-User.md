@@ -3,7 +3,7 @@ This guideline is created for users who want to apply process mining techniques 
 
 ### Table of Contents  
 **[Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)**<br>
-**[Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)**<br>
-**[Usage Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)**<br>
+**[Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)**<br>
+**[Usage Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Intruction-with-Demos)**<br>
 **[KNIME Server](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Server-Usage)**<br>
 This section introduces at first the project pm4knime. The category of nodes are listed in this section, too. Next, guide is given to install KNIME and the community extension pm4knime. After this, sample workflows are presented to show the use of pm4knime with KNIME. Further, there is also one part document about the use of KNIME Server.
