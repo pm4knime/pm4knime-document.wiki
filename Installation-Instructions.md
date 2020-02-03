@@ -1,5 +1,8 @@
 # Installation Instructions
-KNIME is installed at first to enable PM4KNIME usage. After installing KNIME, the PM4KNIME as one KNIME extension is installed separately by giving a link. KNIME Server supports workflow sharing and cooperation in KNIME, its use and installation are optional in this project. 
+KNIME is installed at first to enable PM4KNIME usage. After installing KNIME, the PM4KNIME as one KNIME extension is installed separately by giving a link. KNIME Server supports workflow sharing and cooperation in KNIME, its use and installation are optional in this project.
+#### ATTENTION!! 
+If this is not your first time to install PM4KNIME, due to modification of update sites changes,  please make sure the old update sites are still accessible and right. Otherwise, there will be errors during installation. 
+
 ## KNIME Anlaytic Platform Installation
 This is the installation for the normal user of pm4knime. 
 * [KNIME](https://www.knime.org) version 4.0 or higher 
