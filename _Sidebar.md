@@ -23,6 +23,7 @@
   * [how to release new version of this project](https://github.com/pm4knime/pm4knime-document/wiki/how-to-release-new-version-of-this-project)
 * [Glossary for Developers](https://github.com/pm4knime/pm4knime-document/wiki/Glossary-for-Developers)
 * [Search Guild for KNIME](https://github.com/pm4knime/pm4knime-document/wiki/Search-Guide-on-KNIME-Resource)
+* [PM4KNIME Copyright](https://github.com/pm4knime/pm4knime-document/wiki/PM4KNIME-Copyright)
   
   
 
