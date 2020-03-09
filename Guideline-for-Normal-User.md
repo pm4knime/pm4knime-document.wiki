@@ -1,8 +1,10 @@
 # PM4KNIME Guideline for Normal User
 This PM4KNIME guideline is created for users who want to apply process mining techniques and accomplish their tasks with workflow management system KNIME. If you are not familiar with KNIME or process mining, those websites are recommended, e.g. [KNIME](https://www.knime.com/), [Process Mining](http://www.processmining.org/), [ProM](http://www.promtools.org/doku.php). 
 
-PM4KNIME is developed by PADS group at University RWTH Aachen. As a community extension for KNIME, pm4knime integrates the ProcessMining tools from ProM into KNIME platform. Classical plugins from ProM are wrapped as node extensions in KNIME. 
-The category of nodes is listed in this section, too. Next, guide is given to install KNIME and the community extension pm4knime. After this, sample workflows are presented to show the use of pm4knime with KNIME. Further, there is also one part document about the use of KNIME Server.
+PM4KNIME is developed by Process And Data Science (PADS) group at University RWTH Aachen. As a community extension for KNIME, pm4knime integrates the process mining tools from ProM into KNIME platform. Classical plugins from ProM are wrapped as node extensions in KNIME, which enables the applicability of process mining techniques in analytical workflow.
+
+ 
+The remainder of this page is organized as follows.  Firstly, the category of nodes is listed. Next, a guide is given to install KNIME and the community extension pm4knime. After this, sample workflows are presented to show the use of pm4knime with KNIME. Further, there is also one part document about the use of KNIME Server.
 
 ### **[Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)**<br>
 The current PM4KNIME extension implements the nodes for frequent-used process mining techniques. The category is listed below. 
@@ -22,6 +24,10 @@ The input and output are of the same type in event log. Filtering log, sampling 
 * conversion
 
 It implements the conversion between DataTable in KNIME and XLog for event log. 
+
+* visualization 
+
+It supports the visualization to explore features of data. Currently, only log visualization is implemented to provide trace-variant view and dotted view.  
 ### **[Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)**<br>
 There are two ways to install PM4KNIME extension. 
 * install via KNIME extension mechanism
