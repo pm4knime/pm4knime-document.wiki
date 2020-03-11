@@ -1,9 +1,20 @@
-# Project Introduction
-PM4KNIME is developed by PADS Aachen RWTH Aachen. As a community extension for KNIME, pm4knime integrates the ProcessMining tools from ProM into KNIME platform. Classical plugins from ProM are wrapped as node extensions in KNIME.
+# PM4KNIME Features
+As a community extension for KNIME, PM4KNIME integrates the classical ProM plugins into KNIME platform and brings process mining into the analytical workflow environment. In this way, it eases the users to conduct large-scale and repetitive experiments, reuse and share the process mining analysis by predefined configuration, and process data with existing operations in KNIME.
+
+With respect to the PM4KNIME nodes functionality, we categorize the PM4KIME features in the following part:
 ### Category 
 ![pm4knime category](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category.jpg)
 * io 
-Under io category, there are readers to import event log files in .xes format, Petri nets in .pnml, process tree in .ptml format. Correspondingly, there are writers to export those files into disk.
+Under io category, there are nodes to read and write event log and process models. 
+
+Node Name | Function| Input Type | Output Type 
+------------ | ------------- |------------ | ------------
+ Event Log Reader | read an event log in .xes,.mxml format with strategy of Open Naive or Lenient |file path | event log object in KNIME, shown with log view  | 
+ Event Log Writer| write an event log into .xes,.mxml format |event log, file path |  | 
+ Petrinet Reader/Writer  | read/write an Petri net in format .pnml from/to an local disk |file path  |Petri net is shown in an graph |
+ Process Tree Reader/Writer  | read/write an proces tree in format .ptml from/to an local disk |file path  |Process tree |
+
+
 * discovery 
 Process discovery techniques derive visual models from event logs of information systems, aiming at a better understanding of real business processes. It includes classical process mining discovery algorithms. Their inputs and outputs are listed in the following table.
 
