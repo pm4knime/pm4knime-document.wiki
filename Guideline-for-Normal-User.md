@@ -1,17 +1,17 @@
 # PM4KNIME Guideline for Normal User
-This PM4KNIME guideline is created for users who want to apply process mining techniques and accomplish their tasks with workflow management system KNIME. If you are not familiar with KNIME or process mining, those websites are recommended, e.g. [KNIME](https://www.knime.com/), [Process Mining](http://www.processmining.org/), [ProM](http://www.promtools.org/doku.php). 
+This PM4KNIME guideline is created for users who want to apply process mining techniques and accomplish their tasks in KNIME. Before using PM4KNIME, users are supposed to have basic knowledge with the process mining and operation in KNIME.  The following websites are recommended, e.g. with [KNIME](https://www.knime.com/) to get familiar with analytical workflow environment and its operation, with [Process Mining](http://www.processmining.org/) to understand process mining applicability. 
 
-PM4KNIME is developed by Process And Data Science (PADS) group at University RWTH Aachen. As a community extension for KNIME, pm4knime integrates the process mining tools from ProM into KNIME platform. Classical plugins from ProM are wrapped as node extensions in KNIME, which enables the applicability of process mining techniques in analytical workflow.
+PM4KNIME is developed by Process And Data Science ([PADS](https://www.pads.rwth-aachen.de/cms/~pnbx/PADS/)) group at the university RWTH Aachen. As a community extension for KNIME, PM4KNIME integrates the process mining tools from [ProM](http://www.promtools.org/doku.php) into KNIME platform. Classical plugins from ProM are wrapped as operational nodes in KNIME, which enables the applicability of process mining techniques in the analytical workflow environment.
 
  
-The remainder of this page is organized as follows.  Firstly, the category of nodes is listed. Next, a guide is given to install KNIME and the community extension pm4knime. After this, sample workflows are presented to show the use of pm4knime with KNIME. Further, there is also one part document about the use of KNIME Server.
+The remainder of this page is organized as follows.  Firstly, the category of nodes is listed. Next, a guide is given to install KNIME and the community extension PM4KNIME. After this, sample workflows are presented to show the use of PM4KNIMEwith KNIME. Further, there is also one part documents about the use of KNIME Server.
 
 ### **[Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)**<br>
 The current PM4KNIME extension implements the nodes for frequent-used process mining techniques. The category is listed below. 
-![pm4knime category](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category.jpg)
+![PM4KNIME category](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category.jpg)
 * io  
 
-Under io category, there are readers to import event log files in .xes format, Petri nets in .pnml, process tree in .ptml format. Correspondingly, there are writers to export those files into disk.
+Under the io category, there are readers to import event log files in .xes format, Petri nets in .pnml, process tree in .ptml format. Correspondingly, there are writers to export those files into the disk.
 * discovery 
 
 Process discovery techniques derive visual models from event logs of information systems, aiming at a better understanding of real business processes. It includes classical process mining discovery algorithms. 
@@ -20,7 +20,7 @@ Process discovery techniques derive visual models from event logs of information
 Conformance checking analyzes the deviations between a reference process model and observed behaviors driven from its execution. Firstly, alignment-based replay is carried with inputs of an event log and Petri net. The replayed result is given in alignment. Based on the alignment, it evaluates the model in fitness, precision, and performance.
 * log manipulation 
 
-The input and output are of the same type in event log. Filtering log, sampling log, merge log and adding noises into log are common manipulation on log. 
+The input and output are of the same type in the event log. Filtering log, sampling log, merge log and adding noises into log are common manipulation on log. 
 * conversion
 
 It implements the conversion between DataTable in KNIME and XLog for event log. 
