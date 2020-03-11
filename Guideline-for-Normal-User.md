@@ -30,8 +30,9 @@ It implements the conversion between DataTable in KNIME and XLog for event log.
 It supports the visualization to explore features of data. Currently, only log visualization is implemented to provide trace-variant view and dotted view.  
 ### **[Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)**<br>
 There are two ways to install PM4KNIME extension. 
-* install via KNIME extension mechanism
-* install via an external website. 
+* install via KNIME community extension mechanism
+* install via PADS group website.  
+
 More details can be found in **[Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)**<br>
 Of course, you can check the source code in [github](https://github.com/pm4knime/pm4knime-development) and build your own version.
 ### **[Usage Instructions with Demos](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Intruction-with-Demos)**<br>
