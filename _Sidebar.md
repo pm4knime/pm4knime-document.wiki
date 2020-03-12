@@ -1,7 +1,7 @@
 # pm4knime menu
 * [Home](https://github.com/pm4knime/pm4knime-document/wiki)
 * [Guideline for Normal User](https://github.com/pm4knime/pm4knime-document/wiki/Guideline-for-Normal-User)
-  * [Project Introduction](https://github.com/pm4knime/pm4knime-document/wiki/Project-Introduction)
+  * [PM4KNIME Features](https://github.com/pm4knime/pm4knime-document/wiki/PM4KNIME-Features)
   * [Installation Instructions](https://github.com/pm4knime/pm4knime-document/wiki/Installation-Instructions)
   * [KNIME Important Concepts](https://github.com/pm4knime/pm4knime-document/wiki/KNIME-Important-Concepts)
   * [Usage Intruction with Demos](https://github.com/pm4knime/pm4knime-document/wiki/Usage-Intruction-with-Demos)
