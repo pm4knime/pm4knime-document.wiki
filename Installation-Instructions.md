@@ -1,9 +1,9 @@
 # Installation Instructions
 KNIME is installed at first to enable PM4KNIME usage. After installing KNIME, the PM4KNIME as one KNIME extension is installed separately by giving a link. KNIME Server supports workflow sharing and cooperation in KNIME, its use and installation are optional in this project.
 #### ATTENTION!! 
-If this is not your first time to install PM4KNIME, due to modification of update sites changes,  please make sure the old update sites are still accessible and right. Otherwise, there will be errors during installation. 
+If this is not your first time to install PM4KNIME, due to the modification of update site changes, some old update sites become invalid. Please make sure to delete those invalid update sites at first; Otherwise, there will be errors during installation or the installation is stuck. 
 
-## KNIME Anlaytic Platform Installation
+## KNIME Analaytic Platform Installation
 This is the installation for the normal user of pm4knime. 
 * [KNIME](https://www.knime.org) version 4.0 or higher 
 The KNIME installation can be found in https://www.knime.com/installation. It includes three steps:
@@ -17,23 +17,20 @@ Here, we briefly specify those steps for PM4KNIME extension.
  1. Goto **Help** > **Install new software..**, after running KNIME.
  2. Press **add** button, open Dialog **Add Repository**.
  3. Set the installation location for PM4KNIME.  
-    As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. We will introduce the **url** download at first. 
+    As explained in the KNIME [link](https://www.knime.com/downloads/update), there are two ways to install community extension, one is with **url**, the other is with **local**. Because PM4KNIME is available on KNIME community, so we can use the default update site in KNIME, which is also shown in the screenshot.  
+  KNIME Community Extension(Experimental) :  http://update.knime.com/community-contributions/4.1 
+
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-set-community-extension-website.png)
+
+If this website is not listed in "Available Software Sites", you can add the community experimental website by clicking on Add in the right panel and choosing  
  * **URL** installation
-   1. Set Name = Online PM4KNIME
-   2. Set Location = `http://80.211.142.26/pm4knime-repository/`
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images//PM4KNIME-installation-01.PNG)
+   1. Set Name = KNIME Community Extension(Experiemental)
+   2. Set Location = `http://update.knime.com/community-contributions/4.1`
    3. Click "OK" to return the previous dialog **Available Software**   
- 
- * **Local Installation** 
-   1. Download the .zip file from the link https://github.com/pm4knime/pm4knime-libs/raw/master/pm4knime-jars/pm4knime.p2-0.0.2-SNAPSHOT.zip
-   2. Save it locally
-   3. Set the **Archive** as the path to the .zip file.
-   4. Click "OK" to return the previous dialog **Available Software**   
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-01.PNG)
 
  4. Click **Work with** to select the download location created before. Sometimes, 
 it takes some time to show the extension from the location.  
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-download-location-setting-02.PNG)
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-install-feature.png)
  5. Follow the installation by clicking next.
  6. With **Security Warning**, click **install anyway** to continue the installation.
  7. Restart KNIME
@@ -46,16 +43,15 @@ After installation of PM4KNIME, if there is a new version available, it is recom
  * Specific update for PM4KNIME and Uninstallation
   1. **File** >  **Install KNIME Extension** 
   2. Choose the **what is already installed ** and click on it. It shows the installed extensions in KNIME.
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-update-01.PNG)
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-update.png)
 
   3. Choose pm4knime Feature. At the bottom, three options are shown, **Update**, **Uninstall** and **Properties**.
   4. Click on **Update** and follow the instructions later to update PM4KNIME.  or
   5. Click on **Uninstall** and follow the instructions later to uninstall PM4KNIME. 
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-update-02.PNG)
 
 ### Extension Screenshot
 After restarting KNIME, if installation succeeds, it shows one category `Process Mining` in **Node Repository**. By clicking on the name, we can get an overview of this extension PM4KNIME. 
-![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category-overview.PNG)
+![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/PM4KNIME-category-inKNIME.PNG)
 On the right part of the KNIME, some details information is given on the `Process Mining`. 
 ![image](https://github.com/pm4knime/pm4knime-document/blob/master/images/pm4knime-category-description.PNG)
 
