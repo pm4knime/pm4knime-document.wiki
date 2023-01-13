@@ -1,1 +1,1 @@
-Copyright © 2020 by PADS RWTH Aachen.  
+Copyright © 2023 by Fraunhofer Institute for Applied Information Technology.  
